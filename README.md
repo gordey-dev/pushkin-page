@@ -20,43 +20,27 @@
 
 Открыть `index.html` двойным кликом в браузере.
 
-## Выложить на GitHub Pages
+## Сайт уже опубликован
 
-1. Зарегистрироваться на [github.com](https://github.com) (если ещё нет аккаунта).
-2. Создать **пустой публичный** репозиторий, например `pushkin-page`
-   (без README и .gitignore — они не нужны).
-3. В папке проекта выполнить:
+- **Страница:** https://gordey-dev.github.io/pushkin-page/
+- **Репозиторий:** https://github.com/gordey-dev/pushkin-page
 
-   ```bash
-   cd "/home/gordey/Документы/pushkin-page"
+Ссылка публичная: открывается у любого без входа в GitHub. Аккаунт нужен только
+чтобы менять файлы.
 
-   git remote add origin https://github.com/ЛОГИН/pushkin-page.git
-   git push -u origin main
-   ```
+## Как обновить сайт
 
-   Репозиторий уже инициализирован, файлы добавлены и закоммичены — остаётся
-   только привязать адрес и отправить. `ЛОГИН` заменить на свой ник.
-   Если GitHub попросит пароль — нужен **personal access token**, а не пароль
-   от аккаунта.
+После правок в папке проекта:
 
-   Дальше правки сохранять так:
+```bash
+cd "/home/gordey/Документы/pushkin-page"
+git add .
+git commit -m "что изменил"
+git push
+```
 
-   ```bash
-   git add .
-   git commit -m "что изменил"
-   git push
-   ```
-
-4. В репозитории: **Settings → Pages → Source: Deploy from a branch →
-   Branch: `main`, папка `/ (root)` → Save**.
-5. Через 1–2 минуты страница будет доступна по адресу:
-
-   ```
-   https://ЛОГИН.github.io/pushkin-page/
-   ```
-
-Если назвать репозиторий `ЛОГИН.github.io`, адрес будет короче:
-`https://ЛОГИН.github.io/`.
+GitHub Pages пересоберёт страницу сам за 1–2 минуты — ничего дополнительно
+включать не надо.
 
 ## Как править
 
