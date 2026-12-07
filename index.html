@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Александр Пушкин — Мой Кругъ</title>
+<meta name="description" content="Учебный проект: страница А. С. Пушкина в социальной сети. Посты — подлинные записи из «Дневника 1833–1835 гг.»">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a5885'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='white' font-family='Georgia,serif'%3EА%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="logo" href="#top">
+      <span class="logo__mark">МК</span>
+      <span class="logo__text">Мой&nbsp;Кругъ</span>
+    </a>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+      <input type="search" placeholder="Поиск по кругу" aria-label="Поиск по кругу">
+    </div>
+    <div class="topbar__me" title="Александр Пушкин">
+      <img src="assets/avatar.jpg" alt="">
+    </div>
+  </div>
+</header>
+
+<main class="layout" id="top">
+
+  <!-- ================= ПРОФИЛЬ ================= -->
+  <section class="profile card">
+    <div class="cover">
+      <div class="cover__lines" aria-hidden="true"></div>
+      <p class="cover__motto">Солнце русской поэзии</p>
+    </div>
+
+    <div class="profile__body">
+      <div class="avatar-wrap">
+        <img class="avatar" src="assets/avatar.jpg" alt="Портрет А. С. Пушкина">
+        <span class="status-dot" title="онлайн"></span>
+      </div>
+
+      <div class="profile__head">
+        <h1 class="profile__name">
+          Александр Пушкин
+          <svg class="check" viewBox="0 0 24 24" aria-label="подтверждённая страница"><circle cx="12" cy="12" r="10"/><path d="M7 12.4l3.2 3.2L17 8.8"/></svg>
+        </h1>
+        <p class="profile__status">«На свете счастья нет, но есть покой и воля.»</p>
+        <p class="profile__meta">поэт · Санкт-Петербург · <span class="online">в сети</span></p>
+      </div>
+
+      <dl class="stats">
+        <div><dt>друзей</dt><dd>412</dd></div>
+        <div><dt>подписчиков</dt><dd>12 345</dd></div>
+        <div><dt>записей</dt><dd>47</dd></div>
+      </dl>
+
+      <div class="actions">
+        <button class="btn btn--primary" id="followBtn" type="button">Подписаться</button>
+        <button class="btn btn--ghost" type="button">Написать</button>
+        <button class="btn btn--icon" type="button" title="Ещё">⋯</button>
+      </div>
+
+      <div class="info">
+        <div class="info__item"><span class="info__k">Город</span><span class="info__v">Санкт-Петербург</span></div>
+        <div class="info__item"><span class="info__k">День рождения</span><span class="info__v">6 июня 1799</span></div>
+        <div class="info__item"><span class="info__k">Учёба</span><span class="info__v">Царскосельский лицей, <span class="nowrap">1811–1817</span></span></div>
+        <div class="info__item"><span class="info__k">Семья</span><span class="info__v">женат на Наталье Гончаровой</span></div>
+        <div class="info__item"><span class="info__k">Издаёт</span><span class="info__v">журнал «Современник»</span></div>
+        <div class="info__item"><span class="info__k">Увлечения</span><span class="info__v">история, карты, дуэли</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ДРУЗЬЯ ================= -->
+  <section class="card block">
+    <div class="block__head">
+      <h2>Друзья <span class="muted">412</span></h2>
+      <a href="#" class="block__all">показать всех</a>
+    </div>
+    <ul class="friends">
+      <li class="friend"><span class="friend__ava" style="--c:#5b6b8c">Ж</span><span class="friend__name">Жуковский</span></li>
+      <li class="friend"><span class="friend__ava" style="--c:#7a5c3e">В</span><span class="friend__name">Вяземский</span></li>
+      <li class="friend"><span class="friend__ava" style="--c:#3f6b4f">Г</span><span class="friend__name">Гоголь</span></li>
+      <li class="friend"><span class="friend__ava" style="--c:#8c4a5b">Н</span><span class="friend__name">Наталья</span></li>
+      <li class="friend"><span class="friend__ava" style="--c:#4a6a7a">П</span><span class="friend__name">Плетнёв</span></li>
+      <li class="friend"><span class="friend__ava" style="--c:#6b5a8c">К</span><span class="friend__name">Кюхельбекер</span></li>
+    </ul>
+  </section>
+
+  <!-- ================= ЛЕНТА ================= -->
+  <section class="feed" aria-label="Записи">
+
+    <article class="post card post--pinned">
+      <span class="pin">закреплённая запись</span>
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">1 января 1834 · Санкт-Петербург</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Третьего дня я пожалован в камер-юнкеры (что довольно неприлично моим летам). Но двору хотелось,
+        чтобы Наталья Николаевна танцевала в Аничкове. Так я же сделаюсь русским Dangeau.
+      </blockquote>
+      <p class="post__tags"><span>#дневник</span><span>#1834</span><span>#служба</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="218">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">218</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>42</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>17</span></button>
+      </footer>
+      <div class="comments">
+        <div class="comment">
+          <span class="comment__ava" style="--c:#7a5c3e">В</span>
+          <p><b>Пётр Вяземский</b> Ох, Александр Сергеевич, быть беде...</p>
+        </div>
+        <div class="comment">
+          <span class="comment__ava" style="--c:#8c4a5b">Н</span>
+          <p><b>Наталья Пушкина</b> Зато в Аничкове танцуют.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">8 апреля 1834</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Представлялся. Ждали царицу часа три. <span class="dots">…</span> Я ужасно люблю царицу, несмотря на то,
+        что ей уже 35 лет и даже 36.
+      </blockquote>
+      <p class="post__tags"><span>#двор</span><span>#1834</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="431">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">431</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>89</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>26</span></button>
+      </footer>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">7 апреля 1834</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Моя «Пиковая дама» в большой моде. Игроки понтируют на тройку, семёрку и туза. При дворе нашли сходство
+        между старой графиней и кн. Натальей Петровной и, кажется, не сердятся<span class="dots">…</span>
+      </blockquote>
+      <p class="post__tags"><span>#ПиковаяДама</span><span>#прозa</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="967">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">967</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>154</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>203</span></button>
+      </footer>
+      <div class="comments">
+        <div class="comment">
+          <span class="comment__ava" style="--c:#5b6b8c">Ж</span>
+          <p><b>Василий Жуковский</b> Тройка, семёрка, туз — теперь и я задумался.</p>
+        </div>
+        <div class="comment">
+          <span class="comment__ava" style="--c:#3f6b4f">Г</span>
+          <p><b>Николай Гоголь</b> А продолжение будет?</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">20 марта 1834</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Третьего дня был у кн. Мещерского. Из кареты моей украли подушки, но оставили медвежий ковёр,
+        вероятно за недосугом.
+      </blockquote>
+      <p class="post__tags"><span>#петербургскиевести</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="1204">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">1 204</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>233</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>311</span></button>
+      </footer>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">17 марта 1834</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Вчера было совещание литературное у Греча<span class="dots">…</span> Я подсмотрел много шарлатанства
+        и очень мало толку. <span class="dots">…</span> Тут я встретил доброго Галича и очень ему обрадовался.
+        Он был некогда моим профессором и ободрял меня на поприще, мною избранном.
+      </blockquote>
+      <p class="post__tags"><span>#литература</span><span>#лицей</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="356">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">356</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>61</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>48</span></button>
+      </footer>
+      <div class="comments">
+        <div class="comment">
+          <span class="comment__ava" style="--c:#4a6a7a">П</span>
+          <p><b>Пётр Плетнёв</b> Галич был бы рад это прочесть.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">6 марта 1834</p>
+        </div>
+      </header>
+      <blockquote class="post__text">Слава богу! Масленица кончилась, а с нею и балы.</blockquote>
+      <p class="post__tags"><span>#наконецто</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="812">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">812</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>95</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>140</span></button>
+      </footer>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">28 февраля 1834</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Государыня была больна и около двух недель не выезжала. Я представлялся. Государь позволил мне печатать
+        «Пугачёва»; мне возвращена моя рукопись с его замечаниями (очень дельными).
+      </blockquote>
+      <p class="post__tags"><span>#ИсторияПугачёва</span><span>#цензура</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="589">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">589</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>103</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>77</span></button>
+      </footer>
+    </article>
+
+    <article class="post card">
+      <header class="post__head">
+        <img class="post__ava" src="assets/avatar.jpg" alt="">
+        <div>
+          <p class="post__author">Александр Пушкин <span class="muted">из дневника</span></p>
+          <p class="post__date">3 декабря 1833</p>
+        </div>
+      </header>
+      <blockquote class="post__text">
+        Вчера Гоголь читал мне сказку: «Как Иван Иванович поссорился с Иваном Тимофеевичем», — очень
+        оригинально и очень смешно.
+      </blockquote>
+      <p class="post__tags"><span>#Гоголь</span><span>#чтение</span></p>
+      <footer class="post__foot">
+        <button class="react react--like" type="button" aria-pressed="false" data-count="1503">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7.6 4.1 4.1 0 0 1 19 10.6C19 15.4 12 20 12 20z"/></svg>
+          <span class="react__n">1 503</span>
+        </button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>287</span></button>
+        <button class="react" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14-7-4 14-3-6z"/></svg><span>412</span></button>
+      </footer>
+      <div class="comments">
+        <div class="comment">
+          <span class="comment__ava" style="--c:#3f6b4f">Г</span>
+          <p><b>Николай Гоголь</b> Благодарю, Александр Сергеевич. Пришлю продолжение с оказией.</p>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <footer class="foot">
+    <p>
+      Учебный проект. Цитаты в записях — подлинные фрагменты «Дневника 1833–1835 гг.» А. С. Пушкина
+      (сокращения обозначены «…»). Имена, комментарии, лайки и интерфейс — художественная стилизация.
+    </p>
+    <p>
+      Портрет: О. А. Кипренский, 1827. Общественное достояние (Wikimedia Commons).
+    </p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
